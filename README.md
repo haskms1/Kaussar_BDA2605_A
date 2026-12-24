@@ -28,7 +28,8 @@ Default - showDriver() can be used only in the same package.
 ````
 ### Compile and run
 ````
-Javac *.java
+cd src/main/java
+javac *.java
 java Main
 ````
 ### Screenshot uml
@@ -39,12 +40,12 @@ java Main
 
 ### Reflection
 ````
-Inheritance made the design simpler. I wrote brand, year, dis[layInfoo() only once in Vehicle, 
-and all subclasses use them. Methods overriding helped me chang the behaviour of each vehicle. 
+Inheritance made the design simpler. I wrote brand, year, displayInfo() only once in Vehicle, 
+and all subclasses use them. Methods overriding helped me change the behaviour of each vehicle. 
 In the loop, Java calls the correct method for each object.
 
-One challenge was to understaned access modifiers.Protected field can be used in subclasses, 
-but a privete field canot. Default access works only inside one package. I also had a problem 
+One challenge was to understand access modifiers.Protected field can be used in subclasses, 
+but a private field cannot. Default access works only inside one package. I also had a problem 
 in the constructor, the attribute year outputs 0 because the parameter name had a typo. 
 I fixed it, and the program showed correct year.
 ````
