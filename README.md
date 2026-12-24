@@ -31,9 +31,11 @@ Default - showDriver() can be used only in the same package.
 Javac *.java
 java Main
 ````
-### Screenshots
+### Screenshot uml
+![UML diagram](docs/Screenshots/Vehicle_UML.png)
+### Screenshot output
+![Program output](docs/Screenshots/Output.png)
 
-![uml diagram](docs/Kausar/ideaProjects/Kaussar_BDA2605_2/Kaussar_BDA2605_2/docs/Screenshots/Vehicl_UML.png)
 
 ### Reflection
 ````
