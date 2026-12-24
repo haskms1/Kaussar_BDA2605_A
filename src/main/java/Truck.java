@@ -1,4 +1,16 @@
-package PACKAGE_NAME;
+public class Truck extends Vehicle {
+    private double capacity;
+    private int numAxles;
 
-public class Truck {
+    public Truck(String brand, int year, double capacity, int numAxles) {
+        super(brand, year);
+        this.capacity = capacity;
+        this.numAxles = numAxles;
+    }
+    public void startEngine() {
+        System.out.println(brand + " truck starts. Capacity: " + capacity + " tons, axles: " + numAxles);
+    }
+    public void stopEngine() {
+        System.out.println(brand + " truck engine stops ");
+    }
 }
